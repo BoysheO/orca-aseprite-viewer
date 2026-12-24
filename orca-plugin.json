@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "aseprite-viewer",
+  "name": "Aseprite Viewer",
+  "version": "0.1.0",
+  "description": "Preview .aseprite and .ase files in Orca with a frame timeline, tags, playback and canvas background switching.",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "aseprite",
+        "title": "Aseprite",
+        "extensions": [
+          ".aseprite",
+          ".ase"
+        ],
+        "entry": "editor/main.ts",
+        "frame": "isolated",
+        "contentKind": "bytes",
+        "priority": "default"
+      }
+    ]
+  }
+}

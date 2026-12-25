@@ -4,6 +4,7 @@
   "id": "aseprite-viewer",
   "name": "Aseprite Viewer",
   "version": "0.1.0",
+  "license": "LicenseRef-MITNC-1.1",
   "description": "Preview .aseprite and .ase files in Orca with a frame timeline, tags, playback and canvas background switching.",
   "engines": {
     "orca": ">=1.4.248"

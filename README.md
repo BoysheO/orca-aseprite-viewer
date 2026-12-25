@@ -42,11 +42,11 @@ orca plugin test .
 orca plugin dev load .
 ```
 
-开发时可以用自带示例文件验证：
+开发时可以用任意 `.aseprite` / `.ase` 文件验证：
 
 ```sh
 orca plugin dev watch . --check
-orca plugin open local.aseprite-viewer --editor "$PWD/examples/demo.aseprite"
+orca plugin open local.aseprite-viewer --editor "/path/to/your.aseprite"
 ```
 
 ## 使用
@@ -69,8 +69,6 @@ editor/
   render.ts               图层树、混合模式、Canvas 合成、缩略图
   styles.ts               界面样式（跟随 Orca CSS 变量）
   parser.test.ts          解析器测试（无 DOM 依赖）
-examples/
-  demo.aseprite            供预览/测试的 8 帧示例动画
 ```
 
 ## 发布

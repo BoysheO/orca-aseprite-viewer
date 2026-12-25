@@ -82,3 +82,8 @@ orca plugin release-entry .
 ```
 
 插件权限仅需 `sandboxed-ui`（`customEditors`），没有声明任何宿主 capabilities。
+
+## 许可证
+
+本项目采用 [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)，SPDX 标识为 `LicenseRef-MITNC-1.1`。完整条款见 [`LICENSE`](LICENSE)。
+
